@@ -3,7 +3,7 @@
     {
       "candidates": [
         {
-          "confidence": 0.8108458185195923,
+          "confidence": 0.8899822,
           "datasource": "cmpo",
           "label": "abnormal chromosome segregation phenotype",
           "mappingProvenance": [
@@ -13,8 +13,8 @@
               "matchType": "OLS_EMBEDDING",
               "matchedText": "abnormal chromosome segregation phenotype",
               "method": "semantic",
-              "model": "llama-embed-nemotron-8b_pca512",
-              "similarity": 0.9110627174377441,
+              "model": "harrier-oss-v1-27b_pca512",
+              "similarity": 0.99998,
               "source": "ols:cmpo",
               "target": "http://www.ebi.ac.uk/cmpo/CMPO_0000326"
             }

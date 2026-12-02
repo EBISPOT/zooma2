@@ -3,7 +3,7 @@
     {
       "candidates": [
         {
-          "confidence": 0.7785492658615113,
+          "confidence": 0.79372781,
           "datasource": "chebi",
           "label": "doxycycline",
           "mappingProvenance": [
@@ -13,8 +13,8 @@
               "matchType": "OLS_EMBEDDING",
               "matchedText": "doxycycline",
               "method": "semantic",
-              "model": "llama-embed-nemotron-8b_pca512",
-              "similarity": 0.8747744560241699,
+              "model": "harrier-oss-v1-27b_pca512",
+              "similarity": 0.891829,
               "source": "ols:chebi",
               "target": "http://purl.obolibrary.org/obo/CHEBI_50845"
             }

@@ -3,7 +3,7 @@
     {
       "candidates": [
         {
-          "confidence": 0.7984541988372803,
+          "confidence": 0.8641917800000001,
           "datasource": "chebi",
           "label": "nifedipine",
           "mappingProvenance": [
@@ -13,8 +13,8 @@
               "matchType": "OLS_EMBEDDING",
               "matchedText": "nifedipine",
               "method": "semantic",
-              "model": "llama-embed-nemotron-8b_pca512",
-              "similarity": 0.8971395492553711,
+              "model": "harrier-oss-v1-27b_pca512",
+              "similarity": 0.971002,
               "source": "ols:chebi",
               "target": "http://purl.obolibrary.org/obo/CHEBI_7565"
             }

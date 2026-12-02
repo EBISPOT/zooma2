@@ -1,7 +1,15 @@
 [
   {
     "can_embed": true,
+    "model": "harrier-oss-v1-27b_pca512"
+  },
+  {
+    "can_embed": true,
     "model": "llama-embed-nemotron-8b_pca512"
+  },
+  {
+    "can_embed": false,
+    "model": "text-embedding-3-large_pca512"
   },
   {
     "can_embed": false,

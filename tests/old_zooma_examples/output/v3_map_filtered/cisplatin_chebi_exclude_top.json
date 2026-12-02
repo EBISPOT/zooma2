@@ -3,40 +3,25 @@
     {
       "candidates": [
         {
-          "confidence": 0.8203147,
+          "confidence": 0.8292023199999999,
           "datasource": "chebi",
-          "label": "cisplatin-modified (di)nucleotide",
+          "label": "carboplatin",
           "mappingProvenance": [
             {
               "confidence": null,
               "input": "cisplatin",
               "matchType": "OLS_EMBEDDING",
-              "matchedText": "cisplatin-modified (di)nucleotide",
+              "matchedText": "carboplatin",
               "method": "semantic",
-              "model": "llama-embed-nemotron-8b_pca512",
-              "similarity": 0.89923,
+              "model": "harrier-oss-v1-27b_pca512",
+              "similarity": 0.931688,
               "source": "ols:chebi",
-              "target": "http://purl.obolibrary.org/obo/CHEBI_76397"
+              "target": "http://purl.obolibrary.org/obo/CHEBI_31355"
             }
           ],
           "ontology": "chebi",
-          "supportingProvenance": [
-            [
-              {
-                "confidence": 0.55625,
-                "input": "cisplatin",
-                "matchType": "OLS_LEXICAL_CONTAINED",
-                "matchedText": "cisplatin-modified (di)nucleotide",
-                "method": "lexical",
-                "model": null,
-                "similarity": 0.55625,
-                "source": "ols:chebi",
-                "target": "http://purl.obolibrary.org/obo/CHEBI_76397"
-              }
-            ]
-          ],
-          "termId": "CHEBI_76397",
-          "uri": "http://purl.obolibrary.org/obo/CHEBI_76397"
+          "termId": "CHEBI_31355",
+          "uri": "http://purl.obolibrary.org/obo/CHEBI_31355"
         }
       ],
       "error": null,

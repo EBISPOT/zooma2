@@ -3,7 +3,7 @@
     {
       "candidates": [
         {
-          "confidence": 0.8676366090774537,
+          "confidence": 0.8794391800000001,
           "datasource": "efo",
           "label": "lung adenocarcinoma",
           "mappingProvenance": [
@@ -13,8 +13,8 @@
               "matchType": "OLS_EMBEDDING",
               "matchedText": "obsolete_lung adenocarcinoma",
               "method": "semantic",
-              "model": "llama-embed-nemotron-8b_pca512",
-              "similarity": 0.9524006843566895,
+              "model": "harrier-oss-v1-27b_pca512",
+              "similarity": 0.965662,
               "source": "ols:efo",
               "target": "http://www.ebi.ac.uk/efo/EFO_0000571"
             },
@@ -50,7 +50,7 @@
           "uri": "http://purl.obolibrary.org/obo/MONDO_0005061"
         },
         {
-          "confidence": 0.86557565,
+          "confidence": 0.8794391800000001,
           "datasource": "doid",
           "label": "lung adenocarcinoma",
           "mappingProvenance": [
@@ -60,8 +60,8 @@
               "matchType": "OLS_EMBEDDING",
               "matchedText": "lung adenocarcinoma",
               "method": "semantic",
-              "model": "llama-embed-nemotron-8b_pca512",
-              "similarity": 0.950085,
+              "model": "harrier-oss-v1-27b_pca512",
+              "similarity": 0.965662,
               "source": "ols:doid",
               "target": "http://purl.obolibrary.org/obo/DOID_3910"
             }
@@ -84,6 +84,78 @@
           ],
           "termId": "DOID_3910",
           "uri": "http://purl.obolibrary.org/obo/DOID_3910"
+        },
+        {
+          "confidence": 0.8750052,
+          "datasource": "hp",
+          "label": "Lung adenocarcinoma",
+          "mappingProvenance": [
+            {
+              "confidence": null,
+              "input": "Lung adenocarcinoma disease",
+              "matchType": "OLS_EMBEDDING",
+              "matchedText": "Lung adenocarcinoma",
+              "method": "semantic",
+              "model": "harrier-oss-v1-27b_pca512",
+              "similarity": 0.96068,
+              "source": "ols:hp",
+              "target": "http://purl.obolibrary.org/obo/HP_0030078"
+            }
+          ],
+          "ontology": "hp",
+          "supportingProvenance": [
+            [
+              {
+                "confidence": 0.7037037037037037,
+                "input": "Lung adenocarcinoma disease",
+                "matchType": "OLS_TEXT_TAGGER_SUBSTRING",
+                "matchedText": "Lung adenocarcinoma",
+                "method": "lexical",
+                "model": null,
+                "similarity": 0.7037037037037037,
+                "source": "ols:hp",
+                "target": "http://purl.obolibrary.org/obo/HP_0030078"
+              }
+            ]
+          ],
+          "termId": "HP_0030078",
+          "uri": "http://purl.obolibrary.org/obo/HP_0030078"
+        },
+        {
+          "confidence": 0.8750052,
+          "datasource": "ncit",
+          "label": "Lung Adenocarcinoma",
+          "mappingProvenance": [
+            {
+              "confidence": null,
+              "input": "Lung adenocarcinoma disease",
+              "matchType": "OLS_EMBEDDING",
+              "matchedText": "Lung Adenocarcinoma",
+              "method": "semantic",
+              "model": "harrier-oss-v1-27b_pca512",
+              "similarity": 0.96068,
+              "source": "ols:ncit",
+              "target": "http://purl.obolibrary.org/obo/NCIT_C3512"
+            }
+          ],
+          "ontology": "ncit",
+          "supportingProvenance": [
+            [
+              {
+                "confidence": 0.7037037037037037,
+                "input": "Lung adenocarcinoma disease",
+                "matchType": "OLS_TEXT_TAGGER_SUBSTRING",
+                "matchedText": "Lung Adenocarcinoma",
+                "method": "lexical",
+                "model": null,
+                "similarity": 0.7037037037037037,
+                "source": "ols:ncit",
+                "target": "http://purl.obolibrary.org/obo/NCIT_C3512"
+              }
+            ]
+          ],
+          "termId": "NCIT_C3512",
+          "uri": "http://purl.obolibrary.org/obo/NCIT_C3512"
         }
       ],
       "error": null,

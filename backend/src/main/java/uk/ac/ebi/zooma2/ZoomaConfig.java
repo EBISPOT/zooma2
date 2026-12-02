@@ -17,6 +17,8 @@ public class ZoomaConfig {
 
     public static final String CONFIG_PATH = System.getenv().getOrDefault("ZOOMA2_CONFIG_PATH", "config.json");
     public static final String DEFAULT_OLS_URL = "https://www.ebi.ac.uk/ols4";
+    /** The OLS embedding model used when config.json names none ({@code ols_embedding.model}). */
+    public static final String DEFAULT_OLS_EMBEDDING_MODEL = "harrier-oss-v1-27b_pca512";
 
     public static volatile ZoomaConfig config = loadConfig();
 
@@ -103,6 +105,32 @@ public class ZoomaConfig {
     }
 
     /**
+     * The OLS embedding model behind every embedding call: the text search
+     * ({@code llm_search}) and the similar-class expansion ({@code llm_similar}).
+     * It is one setting because the two feed the same ranking and scores from
+     * different models are not comparable. It must be a model the OLS at
+     * {@link #getOlsUrl()} can embed a query with ({@code can_embed} in its
+     * {@code /api/v2/llm_models}).
+     *
+     * <p>Read once, at first use, like the other {@code ols_embedding} settings:
+     * the matchers and the status report must name the same model for the life
+     * of the process, so a reloaded config.json changes it only after a restart.
+     */
+    public static String olsEmbeddingModel() {
+        return OlsEmbeddingModel.NAME;
+    }
+
+    private static final class OlsEmbeddingModel {
+        static final String NAME = olsEmbeddingModelOf(config);
+    }
+
+    /** {@code ols_embedding.model} of a config, or {@link #DEFAULT_OLS_EMBEDDING_MODEL} when it names none. */
+    static String olsEmbeddingModelOf(ZoomaConfig config) {
+        String model = config != null && config.ols_embedding != null ? config.ols_embedding.model : null;
+        return model != null && !model.isBlank() ? model.trim() : DEFAULT_OLS_EMBEDDING_MODEL;
+    }
+
+    /**
      * "When the caller says the value is a {type}, prefer terms from {namespaces}":
      * a property type matches when every word of one of its {@code types} phrases
      * appears in the type and none of its {@code exclude} words does ("organism
@@ -126,6 +154,8 @@ public class ZoomaConfig {
     }
 
     public static class OlsEmbeddingConfig {
+        /** OLS embedding model to search with; {@link #DEFAULT_OLS_EMBEDDING_MODEL} when absent. */
+        public String model;
         public Double min_similarity;
         public Integer max_deep_results;
         public Integer max_shallow_results;

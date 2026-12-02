@@ -351,18 +351,16 @@ public class OlsClientRepo {
         }
     }
 
-    /**
-     * Get the default embedding model (first one with can_embed: true).
-     * @return Model name or null if none available
-     */
     private volatile String defaultEmbeddingModel;
     private volatile long defaultEmbeddingModelCheckedAt;
     private static final long DEFAULT_MODEL_MEMO_MILLIS = 10 * 60 * 1000L;
 
     /**
-     * Get the default embedding model (first one with can_embed: true), memoised
-     * for ten minutes: every mapping request used to look it up (a cache read at
-     * best, an OLS call at worst) for a value no matcher even reads.
+     * The embedding model ZOOMA searches OLS with: the configured one
+     * ({@link ZoomaConfig#olsEmbeddingModel()}), which is what the
+     * embedding matchers send, provided OLS lists it as a model it can embed a
+     * query with. Null when OLS does not, or its model list is unavailable.
+     * Memoised for ten minutes: every mapping request asks for it.
      */
     public String getDefaultEmbeddingModel() {
         long now = System.currentTimeMillis();
@@ -378,18 +376,18 @@ public class OlsClientRepo {
     }
 
     private String lookupDefaultEmbeddingModel() {
-        var models = getEmbeddingModels();
+        return embeddableModel(ZoomaConfig.olsEmbeddingModel(), getEmbeddingModels());
+    }
+
+    /** {@code configured} if {@code models} (OLS's {@code llm_models}) lists it with {@code can_embed: true}, else null. */
+    static String embeddableModel(String configured, List<Map<String, Object>> models) {
         for (var model : models) {
-            Object canEmbed = model.get("can_embed");
-            if (canEmbed instanceof Boolean && (Boolean) canEmbed) {
-                Object modelName = model.get("model");
-                if (modelName instanceof String) {
-                    System.err.println("Default embedding model: " + modelName);
-                    return (String) modelName;
-                }
+            if (configured.equals(model.get("model")) && Boolean.TRUE.equals(model.get("can_embed"))) {
+                System.err.println("Default embedding model: " + configured);
+                return configured;
             }
         }
-        System.err.println("No embedding model with can_embed=true found");
+        System.err.println("OLS does not list the configured embedding model " + configured + " as one it can embed with");
         return null;
     }
 
