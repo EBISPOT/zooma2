@@ -83,10 +83,10 @@ export interface Datasource {
     title:string
 }
 
+/** An embedding model as GET /v3/api/models returns it (OLS's own model list). */
 export interface Model {
-    name: string
-    canEmbed: boolean
-    hasPrecomputedEmbeddings: boolean
+    model: string
+    can_embed: boolean
 }
 
 // Alias for backward compatibility
@@ -114,6 +114,32 @@ export async function getModels():Promise<Model[]> {
 // Alias for backward compatibility
 export const getLlmModels = getModels;
 export const getEmbeddingModels = getModels;
+
+export interface Status {
+    olsUrl: string
+    /** The OLS embedding model ZOOMA searches with; null when OLS cannot embed with it. */
+    defaultModel: string | null
+    embeddingServiceEnabled: boolean
+}
+
+export async function getStatus():Promise<Status|null> {
+    try {
+        let res = await fetch(apiUrl + '/v3/api/status', {
+            method: 'GET',
+            headers: {
+                'accept': 'application/json'
+            }
+        })
+        if (!res.ok) {
+            console.warn('Failed to fetch status:', res.status)
+            return null
+        }
+        return (await res.json()) as Status
+    } catch (e) {
+        console.warn('Failed to fetch status:', e)
+        return null
+    }
+}
 
 export interface OntologyPreset {
     name: string

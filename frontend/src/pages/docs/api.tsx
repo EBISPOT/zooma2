@@ -19,7 +19,7 @@ import {
 import CheckIcon from "@mui/icons-material/Check";
 import ContentCopyIcon from "@mui/icons-material/ContentCopy";
 import Header from "../../components/Header";
-import { getModels } from "../../api/ZoomaApi";
+import { getStatus } from "../../api/ZoomaApi";
 
 type CodeLanguage = "json" | "ndjson" | "schema" | "text";
 
@@ -324,9 +324,8 @@ export default function Docs() {
   const [defaultModel, setDefaultModel] = useState<string | null>(null);
 
   useEffect(() => {
-    getModels().then(models => {
-      const embeddable = models.find(m => m.canEmbed);
-      setDefaultModel(embeddable ? embeddable.name : "");
+    getStatus().then(status => {
+      setDefaultModel(status?.defaultModel || "");
     });
   }, []);
 
@@ -350,7 +349,7 @@ export default function Docs() {
 
   const modelsResponse = `[
   {
-    "name": "${defaultModel}",
+    "model": "${defaultModel}",
     "can_embed": true
   }
 ]`;
@@ -420,7 +419,7 @@ export default function Docs() {
               <Section id="status" title="GET /status" subtitle="Backend status metadata">
                 <Typography paragraph>
                   Returns runtime metadata useful for diagnostics, including the OLS instance the backend is using and
-                  the default embedding model selected from OLS.
+                  the OLS embedding model its semantic search uses.
                 </Typography>
                 <CodeBlock title="Response">{statusResponse}</CodeBlock>
               </Section>
@@ -436,10 +435,10 @@ export default function Docs() {
 
               <Section id="models" title="GET /models" subtitle="Embedding model metadata">
                 <Typography paragraph>
-                  Returns embedding model metadata from OLS. Use a model whose <InlineCode>can_embed</InlineCode> value
-                  is <InlineCode>true</InlineCode> in mapping requests. If a request omits <InlineCode>model</InlineCode>,
-                  ZOOMA uses the first embeddable model returned by OLS, falling back to{" "}
-                  <InlineCode>{defaultModel}</InlineCode>.
+                  Returns embedding model metadata from OLS. A model whose <InlineCode>can_embed</InlineCode> value
+                  is <InlineCode>true</InlineCode> is one OLS can search with. ZOOMA's semantic search uses the one
+                  that <InlineCode>GET /status</InlineCode> reports as <InlineCode>defaultModel</InlineCode>
+                  {defaultModel ? <> (<InlineCode>{defaultModel}</InlineCode>)</> : null}.
                 </Typography>
                 <CodeBlock title="Response">{modelsResponse}</CodeBlock>
               </Section>
