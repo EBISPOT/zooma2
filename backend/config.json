@@ -107,6 +107,7 @@
         "max_concurrent_requests": 12
     },
     "ols_embedding": {
+        "model": "harrier-oss-v1-27b_pca512",
         "min_similarity": 0.7,
         "max_deep_results": 100,
         "max_shallow_results": 10,

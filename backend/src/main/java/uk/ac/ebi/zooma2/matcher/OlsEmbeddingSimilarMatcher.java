@@ -1,5 +1,6 @@
 package uk.ac.ebi.zooma2.matcher;
 
+import uk.ac.ebi.zooma2.ZoomaConfig;
 import uk.ac.ebi.zooma2.model.Annotation;
 import uk.ac.ebi.zooma2.model.OlsTerm;
 import uk.ac.ebi.zooma2.repo.OlsClientRepo;
@@ -42,7 +43,7 @@ public class OlsEmbeddingSimilarMatcher implements AnnotationMatcher {
     }
 
     private List<String> getDefaultModels() {
-        return List.of("llama-embed-nemotron-8b_pca512");
+        return List.of(ZoomaConfig.olsEmbeddingModel());
     }
 
     @Override

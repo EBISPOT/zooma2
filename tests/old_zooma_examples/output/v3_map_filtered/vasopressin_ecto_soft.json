@@ -41,8 +41,8 @@
                 "matchType": "OLS_EMBEDDING",
                 "matchedText": "vasopressin",
                 "method": "semantic",
-                "model": "llama-embed-nemotron-8b_pca512",
-                "similarity": 0.924345,
+                "model": "harrier-oss-v1-27b_pca512",
+                "similarity": 0.999987,
                 "source": "ols:chebi",
                 "target": "http://purl.obolibrary.org/obo/CHEBI_9937"
               }
@@ -82,6 +82,19 @@
                 "source": "ols:xco",
                 "target": "http://purl.obolibrary.org/obo/XCO_0000932"
               }
+            ],
+            [
+              {
+                "confidence": null,
+                "input": "vasopressin",
+                "matchType": "OLS_EMBEDDING",
+                "matchedText": "vasopressin",
+                "method": "semantic",
+                "model": "harrier-oss-v1-27b_pca512",
+                "similarity": 0.999987,
+                "source": "ols:xco",
+                "target": "http://purl.obolibrary.org/obo/XCO_0000932"
+              }
             ]
           ],
           "termId": "XCO_0000932",
@@ -115,6 +128,19 @@
                 "method": "lexical",
                 "model": null,
                 "similarity": 1.0,
+                "source": "ols:bao",
+                "target": "http://www.bioassayontology.org/bao#BAO_0001044"
+              }
+            ],
+            [
+              {
+                "confidence": null,
+                "input": "vasopressin",
+                "matchType": "OLS_EMBEDDING",
+                "matchedText": "vasopressin",
+                "method": "semantic",
+                "model": "harrier-oss-v1-27b_pca512",
+                "similarity": 0.999987,
                 "source": "ols:bao",
                 "target": "http://www.bioassayontology.org/bao#BAO_0001044"
               }
@@ -290,42 +316,6 @@
           "ontology": "mesh",
           "termId": "mesh_D014667",
           "uri": "http://id.nlm.nih.gov/mesh/D014667"
-        },
-        {
-          "confidence": 0.8434831800000001,
-          "datasource": "ecto",
-          "label": "exposure to vasopressin",
-          "mappingProvenance": [
-            {
-              "confidence": null,
-              "input": "vasopressin",
-              "matchType": "OLS_EMBEDDING",
-              "matchedText": "exposure to vasopressin",
-              "method": "semantic",
-              "model": "llama-embed-nemotron-8b_pca512",
-              "similarity": 0.925262,
-              "source": "ols:ecto",
-              "target": "http://purl.obolibrary.org/obo/ECTO_9000460"
-            }
-          ],
-          "ontology": "ecto",
-          "supportingProvenance": [
-            [
-              {
-                "confidence": 0.6675,
-                "input": "vasopressin",
-                "matchType": "OLS_LEXICAL_CONTAINED",
-                "matchedText": "exposure to vasopressin",
-                "method": "lexical",
-                "model": null,
-                "similarity": 0.6675,
-                "source": "ols:ecto",
-                "target": "http://purl.obolibrary.org/obo/ECTO_9000460"
-              }
-            ]
-          ],
-          "termId": "ECTO_9000460",
-          "uri": "http://purl.obolibrary.org/obo/ECTO_9000460"
         }
       ],
       "error": null,

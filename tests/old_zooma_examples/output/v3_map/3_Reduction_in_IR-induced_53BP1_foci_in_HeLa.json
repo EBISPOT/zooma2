@@ -3,7 +3,7 @@
     {
       "candidates": [
         {
-          "confidence": 0.8000838375091552,
+          "confidence": 0.88578941,
           "datasource": "cmpo",
           "label": "site of double-strand break phenotype",
           "mappingProvenance": [
@@ -13,8 +13,8 @@
               "matchType": "OLS_EMBEDDING",
               "matchedText": "site of double-strand break phenotype",
               "method": "semantic",
-              "model": "llama-embed-nemotron-8b_pca512",
-              "similarity": 0.8989706039428711,
+              "model": "harrier-oss-v1-27b_pca512",
+              "similarity": 0.995269,
               "source": "ols:cmpo",
               "target": "http://www.ebi.ac.uk/cmpo/CMPO_0000180"
             }
@@ -24,7 +24,7 @@
           "uri": "http://www.ebi.ac.uk/cmpo/CMPO_0000180"
         },
         {
-          "confidence": 0.8000838375091552,
+          "confidence": 0.88578941,
           "datasource": "cmpo",
           "label": "decreased number of site of double-strand break phenotype",
           "mappingProvenance": [
@@ -34,8 +34,8 @@
               "matchType": "OLS_EMBEDDING",
               "matchedText": "decreased number of site of double-strand break phenotype",
               "method": "semantic",
-              "model": "llama-embed-nemotron-8b_pca512",
-              "similarity": 0.8989706039428711,
+              "model": "harrier-oss-v1-27b_pca512",
+              "similarity": 0.995269,
               "source": "ols:cmpo",
               "target": "http://www.ebi.ac.uk/cmpo/CMPO_0000181"
             }

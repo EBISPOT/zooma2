@@ -49,8 +49,8 @@
                 "matchType": "OLS_EMBEDDING",
                 "matchedText": "Segawa syndrome, autosomal recessive",
                 "method": "semantic",
-                "model": "llama-embed-nemotron-8b_pca512",
-                "similarity": 0.912322998046875,
+                "model": "harrier-oss-v1-27b_pca512",
+                "similarity": 0.983425,
                 "source": "ols:mesh",
                 "target": "http://id.nlm.nih.gov/mesh/C537537"
               }
@@ -58,6 +58,42 @@
           ],
           "termId": "mesh_C537537",
           "uri": "http://id.nlm.nih.gov/mesh/C537537"
+        },
+        {
+          "confidence": 0.89,
+          "datasource": "mondo",
+          "label": "TH-deficient dopa-responsive dystonia",
+          "mappingProvenance": [
+            {
+              "confidence": 0.89,
+              "input": "Segawa syndrome autosomal recessive",
+              "matchType": "OLS_LEXICAL_CONTAINED",
+              "matchedText": "autosomal recessive Segawa syndrome",
+              "method": "lexical",
+              "model": null,
+              "similarity": 0.89,
+              "source": "ols:mondo",
+              "target": "http://purl.obolibrary.org/obo/MONDO_0011551"
+            }
+          ],
+          "ontology": "mondo",
+          "supportingProvenance": [
+            [
+              {
+                "confidence": null,
+                "input": "Segawa syndrome autosomal recessive",
+                "matchType": "OLS_EMBEDDING",
+                "matchedText": "TH-deficient dopa-responsive dystonia",
+                "method": "semantic",
+                "model": "harrier-oss-v1-27b_pca512",
+                "similarity": 0.979008,
+                "source": "ols:mondo",
+                "target": "http://purl.obolibrary.org/obo/MONDO_0011551"
+              }
+            ]
+          ],
+          "termId": "MONDO_0011551",
+          "uri": "http://purl.obolibrary.org/obo/MONDO_0011551"
         },
         {
           "confidence": 0.89,
@@ -85,8 +121,8 @@
                 "matchType": "OLS_EMBEDDING",
                 "matchedText": "autosomal recessive Segawa syndrome",
                 "method": "semantic",
-                "model": "llama-embed-nemotron-8b_pca512",
-                "similarity": 0.879412,
+                "model": "harrier-oss-v1-27b_pca512",
+                "similarity": 0.973592,
                 "source": "ols:doid",
                 "target": "http://purl.obolibrary.org/obo/DOID_0051059"
               }
@@ -94,6 +130,78 @@
           ],
           "termId": "DOID_0051059",
           "uri": "http://purl.obolibrary.org/obo/DOID_0051059"
+        },
+        {
+          "confidence": 0.89,
+          "datasource": "ncit",
+          "label": "Tyrosine Hydroxylase Deficiency",
+          "mappingProvenance": [
+            {
+              "confidence": 0.89,
+              "input": "Segawa syndrome autosomal recessive",
+              "matchType": "OLS_LEXICAL_CONTAINED",
+              "matchedText": "Segawa Syndrome, Autosomal Recessive",
+              "method": "lexical",
+              "model": null,
+              "similarity": 0.89,
+              "source": "ols:ncit",
+              "target": "http://purl.obolibrary.org/obo/NCIT_C157158"
+            }
+          ],
+          "ontology": "ncit",
+          "supportingProvenance": [
+            [
+              {
+                "confidence": null,
+                "input": "Segawa syndrome autosomal recessive",
+                "matchType": "OLS_EMBEDDING",
+                "matchedText": "Tyrosine Hydroxylase Deficiency",
+                "method": "semantic",
+                "model": "harrier-oss-v1-27b_pca512",
+                "similarity": 0.972483,
+                "source": "ols:ncit",
+                "target": "http://purl.obolibrary.org/obo/NCIT_C157158"
+              }
+            ]
+          ],
+          "termId": "NCIT_C157158",
+          "uri": "http://purl.obolibrary.org/obo/NCIT_C157158"
+        },
+        {
+          "confidence": 0.89,
+          "datasource": "ordo",
+          "label": "Autosomal recessive dopa-responsive dystonia",
+          "mappingProvenance": [
+            {
+              "confidence": 0.89,
+              "input": "Segawa syndrome autosomal recessive",
+              "matchType": "OLS_LEXICAL_CONTAINED",
+              "matchedText": "Autosomal recessive Segawa syndrome",
+              "method": "lexical",
+              "model": null,
+              "similarity": 0.89,
+              "source": "ols:ordo",
+              "target": "http://www.orpha.net/ORDO/Orphanet_101150"
+            }
+          ],
+          "ontology": "ordo",
+          "supportingProvenance": [
+            [
+              {
+                "confidence": null,
+                "input": "Segawa syndrome autosomal recessive",
+                "matchType": "OLS_EMBEDDING",
+                "matchedText": "Autosomal recessive dopa-responsive dystonia",
+                "method": "semantic",
+                "model": "harrier-oss-v1-27b_pca512",
+                "similarity": 0.999977,
+                "source": "ols:ordo",
+                "target": "http://www.orpha.net/ORDO/Orphanet_101150"
+              }
+            ]
+          ],
+          "termId": "Orphanet_101150",
+          "uri": "http://www.orpha.net/ORDO/Orphanet_101150"
         }
       ],
       "error": null,

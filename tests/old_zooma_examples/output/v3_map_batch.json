@@ -227,7 +227,7 @@
     {
       "candidates": [
         {
-          "confidence": 0.8000838375091552,
+          "confidence": 0.88578941,
           "datasource": "cmpo",
           "label": "site of double-strand break phenotype",
           "mappingProvenance": [
@@ -237,8 +237,8 @@
               "matchType": "OLS_EMBEDDING",
               "matchedText": "site of double-strand break phenotype",
               "method": "semantic",
-              "model": "llama-embed-nemotron-8b_pca512",
-              "similarity": 0.8989706039428711,
+              "model": "harrier-oss-v1-27b_pca512",
+              "similarity": 0.995269,
               "source": "ols:cmpo",
               "target": "http://www.ebi.ac.uk/cmpo/CMPO_0000180"
             }
@@ -248,7 +248,7 @@
           "uri": "http://www.ebi.ac.uk/cmpo/CMPO_0000180"
         },
         {
-          "confidence": 0.8000838375091552,
+          "confidence": 0.88578941,
           "datasource": "cmpo",
           "label": "decreased number of site of double-strand break phenotype",
           "mappingProvenance": [
@@ -258,8 +258,8 @@
               "matchType": "OLS_EMBEDDING",
               "matchedText": "decreased number of site of double-strand break phenotype",
               "method": "semantic",
-              "model": "llama-embed-nemotron-8b_pca512",
-              "similarity": 0.8989706039428711,
+              "model": "harrier-oss-v1-27b_pca512",
+              "similarity": 0.995269,
               "source": "ols:cmpo",
               "target": "http://www.ebi.ac.uk/cmpo/CMPO_0000181"
             }
@@ -276,28 +276,7 @@
     {
       "candidates": [
         {
-          "confidence": 0.8271795511245728,
-          "datasource": "cmpo",
-          "label": "increased substrate-dependent cell migration, cell extension phenotype",
-          "mappingProvenance": [
-            {
-              "confidence": null,
-              "input": "Impaired cell migration with increased protrusive activity",
-              "matchType": "OLS_EMBEDDING",
-              "matchedText": "increased substrate-dependent cell migration, cell extension phenotype",
-              "method": "semantic",
-              "model": "llama-embed-nemotron-8b_pca512",
-              "similarity": 0.929415225982666,
-              "source": "ols:cmpo",
-              "target": "http://www.ebi.ac.uk/cmpo/CMPO_0000349"
-            }
-          ],
-          "ontology": "cmpo",
-          "termId": "CMPO_0000349",
-          "uri": "http://www.ebi.ac.uk/cmpo/CMPO_0000349"
-        },
-        {
-          "confidence": 0.8271795511245728,
+          "confidence": 0.88998932,
           "datasource": "cmpo",
           "label": "impaired cell migration",
           "mappingProvenance": [
@@ -307,8 +286,8 @@
               "matchType": "OLS_EMBEDDING",
               "matchedText": "impaired cell migration",
               "method": "semantic",
-              "model": "llama-embed-nemotron-8b_pca512",
-              "similarity": 0.929415225982666,
+              "model": "harrier-oss-v1-27b_pca512",
+              "similarity": 0.999988,
               "source": "ols:cmpo",
               "target": "http://www.ebi.ac.uk/cmpo/CMPO_0000309"
             }
@@ -316,6 +295,27 @@
           "ontology": "cmpo",
           "termId": "CMPO_0000309",
           "uri": "http://www.ebi.ac.uk/cmpo/CMPO_0000309"
+        },
+        {
+          "confidence": 0.88998932,
+          "datasource": "cmpo",
+          "label": "increased substrate-dependent cell migration, cell extension phenotype",
+          "mappingProvenance": [
+            {
+              "confidence": null,
+              "input": "Impaired cell migration with increased protrusive activity",
+              "matchType": "OLS_EMBEDDING",
+              "matchedText": "increased substrate-dependent cell migration, cell extension phenotype",
+              "method": "semantic",
+              "model": "harrier-oss-v1-27b_pca512",
+              "similarity": 0.999988,
+              "source": "ols:cmpo",
+              "target": "http://www.ebi.ac.uk/cmpo/CMPO_0000349"
+            }
+          ],
+          "ontology": "cmpo",
+          "termId": "CMPO_0000349",
+          "uri": "http://www.ebi.ac.uk/cmpo/CMPO_0000349"
         }
       ],
       "error": null,
@@ -325,112 +325,7 @@
     {
       "candidates": [
         {
-          "confidence": 0.8481047058105469,
-          "datasource": "efo",
-          "label": "129xC57BL/6",
-          "mappingProvenance": [
-            {
-              "confidence": null,
-              "input": "C57Black/6",
-              "matchType": "OLS_EMBEDDING",
-              "matchedText": "129xC57BL/6",
-              "method": "semantic",
-              "model": "llama-embed-nemotron-8b_pca512",
-              "similarity": 0.9529266357421875,
-              "source": "ols:efo",
-              "target": "http://www.ebi.ac.uk/efo/EFO_0000601"
-            }
-          ],
-          "ontology": "efo",
-          "termId": "EFO_0000601",
-          "uri": "http://www.ebi.ac.uk/efo/EFO_0000601"
-        },
-        {
-          "confidence": 0.8481042814254761,
-          "datasource": "ncit",
-          "label": "C57BL/6ByJ Mouse",
-          "mappingProvenance": [
-            {
-              "confidence": null,
-              "input": "C57Black/6",
-              "matchType": "OLS_EMBEDDING",
-              "matchedText": "C57BL/6ByJ Mouse",
-              "method": "semantic",
-              "model": "llama-embed-nemotron-8b_pca512",
-              "similarity": 0.9529261589050293,
-              "source": "ols:ncit",
-              "target": "http://purl.obolibrary.org/obo/NCIT_C37382"
-            }
-          ],
-          "ontology": "ncit",
-          "termId": "NCIT_C37382",
-          "uri": "http://purl.obolibrary.org/obo/NCIT_C37382"
-        },
-        {
-          "confidence": 0.8469397687911987,
-          "datasource": "ncit",
-          "label": "C57BL/6By Mouse",
-          "mappingProvenance": [
-            {
-              "confidence": null,
-              "input": "C57Black/6",
-              "matchType": "OLS_EMBEDDING",
-              "matchedText": "C57BL/6By Mouse",
-              "method": "semantic",
-              "model": "llama-embed-nemotron-8b_pca512",
-              "similarity": 0.9516177177429199,
-              "source": "ols:ncit",
-              "target": "http://purl.obolibrary.org/obo/NCIT_C37381"
-            }
-          ],
-          "ontology": "ncit",
-          "termId": "NCIT_C37381",
-          "uri": "http://purl.obolibrary.org/obo/NCIT_C37381"
-        },
-        {
-          "confidence": 0.8461784219741821,
-          "datasource": "ncit",
-          "label": "C57BL/6Pas Mouse",
-          "mappingProvenance": [
-            {
-              "confidence": null,
-              "input": "C57Black/6",
-              "matchType": "OLS_EMBEDDING",
-              "matchedText": "C57BL/6Pas Mouse",
-              "method": "semantic",
-              "model": "llama-embed-nemotron-8b_pca512",
-              "similarity": 0.9507622718811035,
-              "source": "ols:ncit",
-              "target": "http://purl.obolibrary.org/obo/NCIT_C37386"
-            }
-          ],
-          "ontology": "ncit",
-          "termId": "NCIT_C37386",
-          "uri": "http://purl.obolibrary.org/obo/NCIT_C37386"
-        },
-        {
-          "confidence": 0.8453190422058106,
-          "datasource": "efo",
-          "label": "C57BL/6NTac",
-          "mappingProvenance": [
-            {
-              "confidence": null,
-              "input": "C57Black/6",
-              "matchType": "OLS_EMBEDDING",
-              "matchedText": "C57BL/6NTac",
-              "method": "semantic",
-              "model": "llama-embed-nemotron-8b_pca512",
-              "similarity": 0.9497966766357422,
-              "source": "ols:efo",
-              "target": "http://www.ebi.ac.uk/efo/EFO_0020093"
-            }
-          ],
-          "ontology": "efo",
-          "termId": "EFO_0020093",
-          "uri": "http://www.ebi.ac.uk/efo/EFO_0020093"
-        },
-        {
-          "confidence": 0.8452303457260132,
+          "confidence": 0.8682679799999999,
           "datasource": "efo",
           "label": "C57BL",
           "mappingProvenance": [
@@ -440,8 +335,8 @@
               "matchType": "OLS_EMBEDDING",
               "matchedText": "C57BL",
               "method": "semantic",
-              "model": "llama-embed-nemotron-8b_pca512",
-              "similarity": 0.9496970176696777,
+              "model": "harrier-oss-v1-27b_pca512",
+              "similarity": 0.975582,
               "source": "ols:efo",
               "target": "http://www.ebi.ac.uk/efo/EFO_0005181"
             }
@@ -451,67 +346,46 @@
           "uri": "http://www.ebi.ac.uk/efo/EFO_0005181"
         },
         {
-          "confidence": 0.8450958156585694,
+          "confidence": 0.8682679799999999,
           "datasource": "efo",
-          "label": "C57BL/6JxCAST/EiJ",
+          "label": "C57BL/6",
           "mappingProvenance": [
             {
               "confidence": null,
               "input": "C57Black/6",
               "matchType": "OLS_EMBEDDING",
-              "matchedText": "C57BL/6JxCAST/EiJ",
+              "matchedText": "C57BL/6",
               "method": "semantic",
-              "model": "llama-embed-nemotron-8b_pca512",
-              "similarity": 0.9495458602905273,
+              "model": "harrier-oss-v1-27b_pca512",
+              "similarity": 0.975582,
               "source": "ols:efo",
-              "target": "http://www.ebi.ac.uk/efo/EFO_0010946"
+              "target": "http://www.ebi.ac.uk/efo/EFO_0022397"
             }
           ],
           "ontology": "efo",
-          "termId": "EFO_0010946",
-          "uri": "http://www.ebi.ac.uk/efo/EFO_0010946"
+          "termId": "EFO_0022397",
+          "uri": "http://www.ebi.ac.uk/efo/EFO_0022397"
         },
         {
-          "confidence": 0.8446693086624145,
-          "datasource": "efo",
-          "label": "C57BL/6J",
+          "confidence": 0.8682679799999999,
+          "datasource": "ncit",
+          "label": "C57BL/6 Mouse",
           "mappingProvenance": [
             {
               "confidence": null,
               "input": "C57Black/6",
               "matchType": "OLS_EMBEDDING",
-              "matchedText": "C57BL/6J",
+              "matchedText": "C57BL/6 Mouse",
               "method": "semantic",
-              "model": "llama-embed-nemotron-8b_pca512",
-              "similarity": 0.9490666389465332,
-              "source": "ols:efo",
-              "target": "http://www.ebi.ac.uk/efo/EFO_0000606"
+              "model": "harrier-oss-v1-27b_pca512",
+              "similarity": 0.975582,
+              "source": "ols:ncit",
+              "target": "http://purl.obolibrary.org/obo/NCIT_C14424"
             }
           ],
-          "ontology": "efo",
-          "termId": "EFO_0000606",
-          "uri": "http://www.ebi.ac.uk/efo/EFO_0000606"
-        },
-        {
-          "confidence": 0.844344654083252,
-          "datasource": "efo",
-          "label": "C57BL/6NCrl",
-          "mappingProvenance": [
-            {
-              "confidence": null,
-              "input": "C57Black/6",
-              "matchType": "OLS_EMBEDDING",
-              "matchedText": "C57BL/6NCrl",
-              "method": "semantic",
-              "model": "llama-embed-nemotron-8b_pca512",
-              "similarity": 0.9487018585205078,
-              "source": "ols:efo",
-              "target": "http://www.ebi.ac.uk/efo/EFO_0011030"
-            }
-          ],
-          "ontology": "efo",
-          "termId": "EFO_0011030",
-          "uri": "http://www.ebi.ac.uk/efo/EFO_0011030"
+          "ontology": "ncit",
+          "termId": "NCIT_C14424",
+          "uri": "http://purl.obolibrary.org/obo/NCIT_C14424"
         }
       ],
       "error": null,
@@ -619,7 +493,7 @@
     {
       "candidates": [
         {
-          "confidence": 0.8108458185195923,
+          "confidence": 0.8899822,
           "datasource": "cmpo",
           "label": "abnormal chromosome segregation phenotype",
           "mappingProvenance": [
@@ -629,8 +503,8 @@
               "matchType": "OLS_EMBEDDING",
               "matchedText": "abnormal chromosome segregation phenotype",
               "method": "semantic",
-              "model": "llama-embed-nemotron-8b_pca512",
-              "similarity": 0.9110627174377441,
+              "model": "harrier-oss-v1-27b_pca512",
+              "similarity": 0.99998,
               "source": "ols:cmpo",
               "target": "http://www.ebi.ac.uk/cmpo/CMPO_0000326"
             }
@@ -693,8 +567,8 @@
                 "matchType": "OLS_EMBEDDING",
                 "matchedText": "Segawa syndrome, autosomal recessive",
                 "method": "semantic",
-                "model": "llama-embed-nemotron-8b_pca512",
-                "similarity": 0.912322998046875,
+                "model": "harrier-oss-v1-27b_pca512",
+                "similarity": 0.983425,
                 "source": "ols:mesh",
                 "target": "http://id.nlm.nih.gov/mesh/C537537"
               }
@@ -702,6 +576,42 @@
           ],
           "termId": "mesh_C537537",
           "uri": "http://id.nlm.nih.gov/mesh/C537537"
+        },
+        {
+          "confidence": 0.89,
+          "datasource": "mondo",
+          "label": "TH-deficient dopa-responsive dystonia",
+          "mappingProvenance": [
+            {
+              "confidence": 0.89,
+              "input": "Segawa syndrome autosomal recessive",
+              "matchType": "OLS_LEXICAL_CONTAINED",
+              "matchedText": "autosomal recessive Segawa syndrome",
+              "method": "lexical",
+              "model": null,
+              "similarity": 0.89,
+              "source": "ols:mondo",
+              "target": "http://purl.obolibrary.org/obo/MONDO_0011551"
+            }
+          ],
+          "ontology": "mondo",
+          "supportingProvenance": [
+            [
+              {
+                "confidence": null,
+                "input": "Segawa syndrome autosomal recessive",
+                "matchType": "OLS_EMBEDDING",
+                "matchedText": "TH-deficient dopa-responsive dystonia",
+                "method": "semantic",
+                "model": "harrier-oss-v1-27b_pca512",
+                "similarity": 0.979008,
+                "source": "ols:mondo",
+                "target": "http://purl.obolibrary.org/obo/MONDO_0011551"
+              }
+            ]
+          ],
+          "termId": "MONDO_0011551",
+          "uri": "http://purl.obolibrary.org/obo/MONDO_0011551"
         },
         {
           "confidence": 0.89,
@@ -729,8 +639,8 @@
                 "matchType": "OLS_EMBEDDING",
                 "matchedText": "autosomal recessive Segawa syndrome",
                 "method": "semantic",
-                "model": "llama-embed-nemotron-8b_pca512",
-                "similarity": 0.879412,
+                "model": "harrier-oss-v1-27b_pca512",
+                "similarity": 0.973592,
                 "source": "ols:doid",
                 "target": "http://purl.obolibrary.org/obo/DOID_0051059"
               }
@@ -738,6 +648,78 @@
           ],
           "termId": "DOID_0051059",
           "uri": "http://purl.obolibrary.org/obo/DOID_0051059"
+        },
+        {
+          "confidence": 0.89,
+          "datasource": "ncit",
+          "label": "Tyrosine Hydroxylase Deficiency",
+          "mappingProvenance": [
+            {
+              "confidence": 0.89,
+              "input": "Segawa syndrome autosomal recessive",
+              "matchType": "OLS_LEXICAL_CONTAINED",
+              "matchedText": "Segawa Syndrome, Autosomal Recessive",
+              "method": "lexical",
+              "model": null,
+              "similarity": 0.89,
+              "source": "ols:ncit",
+              "target": "http://purl.obolibrary.org/obo/NCIT_C157158"
+            }
+          ],
+          "ontology": "ncit",
+          "supportingProvenance": [
+            [
+              {
+                "confidence": null,
+                "input": "Segawa syndrome autosomal recessive",
+                "matchType": "OLS_EMBEDDING",
+                "matchedText": "Tyrosine Hydroxylase Deficiency",
+                "method": "semantic",
+                "model": "harrier-oss-v1-27b_pca512",
+                "similarity": 0.972483,
+                "source": "ols:ncit",
+                "target": "http://purl.obolibrary.org/obo/NCIT_C157158"
+              }
+            ]
+          ],
+          "termId": "NCIT_C157158",
+          "uri": "http://purl.obolibrary.org/obo/NCIT_C157158"
+        },
+        {
+          "confidence": 0.89,
+          "datasource": "ordo",
+          "label": "Autosomal recessive dopa-responsive dystonia",
+          "mappingProvenance": [
+            {
+              "confidence": 0.89,
+              "input": "Segawa syndrome autosomal recessive",
+              "matchType": "OLS_LEXICAL_CONTAINED",
+              "matchedText": "Autosomal recessive Segawa syndrome",
+              "method": "lexical",
+              "model": null,
+              "similarity": 0.89,
+              "source": "ols:ordo",
+              "target": "http://www.orpha.net/ORDO/Orphanet_101150"
+            }
+          ],
+          "ontology": "ordo",
+          "supportingProvenance": [
+            [
+              {
+                "confidence": null,
+                "input": "Segawa syndrome autosomal recessive",
+                "matchType": "OLS_EMBEDDING",
+                "matchedText": "Autosomal recessive dopa-responsive dystonia",
+                "method": "semantic",
+                "model": "harrier-oss-v1-27b_pca512",
+                "similarity": 0.999977,
+                "source": "ols:ordo",
+                "target": "http://www.orpha.net/ORDO/Orphanet_101150"
+              }
+            ]
+          ],
+          "termId": "Orphanet_101150",
+          "uri": "http://www.orpha.net/ORDO/Orphanet_101150"
         }
       ],
       "error": null,
@@ -1160,61 +1142,25 @@
     {
       "candidates": [
         {
-          "confidence": 0.7773544000000001,
+          "confidence": 0.88998754,
           "datasource": "mondo",
-          "label": "long QT syndrome 3",
+          "label": "familial long QT syndrome",
           "mappingProvenance": [
             {
               "confidence": null,
               "input": "Long QT syndrome 3/6, digenic",
               "matchType": "OLS_EMBEDDING",
-              "matchedText": "long QT syndrome 3",
+              "matchedText": "familial long QT syndrome",
               "method": "semantic",
-              "model": "llama-embed-nemotron-8b_pca512",
-              "similarity": 0.85096,
+              "model": "harrier-oss-v1-27b_pca512",
+              "similarity": 0.999986,
               "source": "ols:mondo",
-              "target": "http://purl.obolibrary.org/obo/MONDO_0011377"
+              "target": "http://purl.obolibrary.org/obo/MONDO_0019171"
             }
           ],
           "ontology": "mondo",
-          "supportingProvenance": [
-            [
-              {
-                "confidence": 0.6206896551724138,
-                "input": "Long QT syndrome 3/6, digenic",
-                "matchType": "OLS_TEXT_TAGGER_SUBSTRING",
-                "matchedText": "long QT syndrome 3",
-                "method": "lexical",
-                "model": null,
-                "similarity": 0.6206896551724138,
-                "source": "ols:mondo",
-                "target": "http://purl.obolibrary.org/obo/MONDO_0011377"
-              }
-            ]
-          ],
-          "termId": "MONDO_0011377",
-          "uri": "http://purl.obolibrary.org/obo/MONDO_0011377"
-        },
-        {
-          "confidence": 0.5833333333333334,
-          "datasource": "mesh",
-          "label": "Long Qt Syndrome 3-6",
-          "mappingProvenance": [
-            {
-              "confidence": 0.5833333333333334,
-              "input": "Long QT syndrome 3/6, digenic",
-              "matchType": "OLS_LEXICAL_FUZZY",
-              "matchedText": "Long Qt Syndrome 3-6",
-              "method": "lexical",
-              "model": null,
-              "similarity": 0.5833333333333334,
-              "source": "ols:mesh",
-              "target": "http://id.nlm.nih.gov/mesh/C566334"
-            }
-          ],
-          "ontology": "mesh",
-          "termId": "mesh_C566334",
-          "uri": "http://id.nlm.nih.gov/mesh/C566334"
+          "termId": "MONDO_0019171",
+          "uri": "http://purl.obolibrary.org/obo/MONDO_0019171"
         }
       ],
       "error": null,
@@ -1224,7 +1170,7 @@
     {
       "candidates": [
         {
-          "confidence": 0.8676366090774537,
+          "confidence": 0.8794391800000001,
           "datasource": "efo",
           "label": "lung adenocarcinoma",
           "mappingProvenance": [
@@ -1234,8 +1180,8 @@
               "matchType": "OLS_EMBEDDING",
               "matchedText": "obsolete_lung adenocarcinoma",
               "method": "semantic",
-              "model": "llama-embed-nemotron-8b_pca512",
-              "similarity": 0.9524006843566895,
+              "model": "harrier-oss-v1-27b_pca512",
+              "similarity": 0.965662,
               "source": "ols:efo",
               "target": "http://www.ebi.ac.uk/efo/EFO_0000571"
             },
@@ -1271,7 +1217,7 @@
           "uri": "http://purl.obolibrary.org/obo/MONDO_0005061"
         },
         {
-          "confidence": 0.86557565,
+          "confidence": 0.8794391800000001,
           "datasource": "doid",
           "label": "lung adenocarcinoma",
           "mappingProvenance": [
@@ -1281,8 +1227,8 @@
               "matchType": "OLS_EMBEDDING",
               "matchedText": "lung adenocarcinoma",
               "method": "semantic",
-              "model": "llama-embed-nemotron-8b_pca512",
-              "similarity": 0.950085,
+              "model": "harrier-oss-v1-27b_pca512",
+              "similarity": 0.965662,
               "source": "ols:doid",
               "target": "http://purl.obolibrary.org/obo/DOID_3910"
             }
@@ -1305,6 +1251,78 @@
           ],
           "termId": "DOID_3910",
           "uri": "http://purl.obolibrary.org/obo/DOID_3910"
+        },
+        {
+          "confidence": 0.8750052,
+          "datasource": "hp",
+          "label": "Lung adenocarcinoma",
+          "mappingProvenance": [
+            {
+              "confidence": null,
+              "input": "Lung adenocarcinoma disease",
+              "matchType": "OLS_EMBEDDING",
+              "matchedText": "Lung adenocarcinoma",
+              "method": "semantic",
+              "model": "harrier-oss-v1-27b_pca512",
+              "similarity": 0.96068,
+              "source": "ols:hp",
+              "target": "http://purl.obolibrary.org/obo/HP_0030078"
+            }
+          ],
+          "ontology": "hp",
+          "supportingProvenance": [
+            [
+              {
+                "confidence": 0.7037037037037037,
+                "input": "Lung adenocarcinoma disease",
+                "matchType": "OLS_TEXT_TAGGER_SUBSTRING",
+                "matchedText": "Lung adenocarcinoma",
+                "method": "lexical",
+                "model": null,
+                "similarity": 0.7037037037037037,
+                "source": "ols:hp",
+                "target": "http://purl.obolibrary.org/obo/HP_0030078"
+              }
+            ]
+          ],
+          "termId": "HP_0030078",
+          "uri": "http://purl.obolibrary.org/obo/HP_0030078"
+        },
+        {
+          "confidence": 0.8750052,
+          "datasource": "ncit",
+          "label": "Lung Adenocarcinoma",
+          "mappingProvenance": [
+            {
+              "confidence": null,
+              "input": "Lung adenocarcinoma disease",
+              "matchType": "OLS_EMBEDDING",
+              "matchedText": "Lung Adenocarcinoma",
+              "method": "semantic",
+              "model": "harrier-oss-v1-27b_pca512",
+              "similarity": 0.96068,
+              "source": "ols:ncit",
+              "target": "http://purl.obolibrary.org/obo/NCIT_C3512"
+            }
+          ],
+          "ontology": "ncit",
+          "supportingProvenance": [
+            [
+              {
+                "confidence": 0.7037037037037037,
+                "input": "Lung adenocarcinoma disease",
+                "matchType": "OLS_TEXT_TAGGER_SUBSTRING",
+                "matchedText": "Lung Adenocarcinoma",
+                "method": "lexical",
+                "model": null,
+                "similarity": 0.7037037037037037,
+                "source": "ols:ncit",
+                "target": "http://purl.obolibrary.org/obo/NCIT_C3512"
+              }
+            ]
+          ],
+          "termId": "NCIT_C3512",
+          "uri": "http://purl.obolibrary.org/obo/NCIT_C3512"
         }
       ],
       "error": null,
@@ -1314,7 +1332,7 @@
     {
       "candidates": [
         {
-          "confidence": 0.7785492658615113,
+          "confidence": 0.79372781,
           "datasource": "chebi",
           "label": "doxycycline",
           "mappingProvenance": [
@@ -1324,8 +1342,8 @@
               "matchType": "OLS_EMBEDDING",
               "matchedText": "doxycycline",
               "method": "semantic",
-              "model": "llama-embed-nemotron-8b_pca512",
-              "similarity": 0.8747744560241699,
+              "model": "harrier-oss-v1-27b_pca512",
+              "similarity": 0.891829,
               "source": "ols:chebi",
               "target": "http://purl.obolibrary.org/obo/CHEBI_50845"
             }
@@ -1363,76 +1381,46 @@
           "uri": "http://purl.org/sig/ont/fma/fma24478"
         },
         {
-          "confidence": 0.8022108602523804,
-          "datasource": "snomed",
-          "label": "Infection of left tibia associated with internal fixation device (disorder)",
+          "confidence": 0.8212742000000001,
+          "datasource": "uberon",
+          "label": "diaphysis of tibia",
           "mappingProvenance": [
             {
               "confidence": null,
               "input": "left tibia",
               "matchType": "OLS_EMBEDDING",
-              "matchedText": "Infection of left tibia associated with internal fixation device (disorder)",
+              "matchedText": "diaphysis of tibia",
               "method": "semantic",
-              "model": "llama-embed-nemotron-8b_pca512",
-              "similarity": 0.8788886070251465,
-              "source": "ols:snomed",
-              "target": "http://snomed.info/id/12214691000119109"
+              "model": "harrier-oss-v1-27b_pca512",
+              "similarity": 0.92278,
+              "source": "ols:uberon",
+              "target": "http://purl.obolibrary.org/obo/UBERON_0013280"
             }
           ],
-          "ontology": "snomed",
-          "supportingProvenance": [
-            [
-              {
-                "confidence": 0.55625,
-                "input": "left tibia",
-                "matchType": "OLS_LEXICAL_CONTAINED",
-                "matchedText": "Infection of left tibia associated with internal fixation device (disorder)",
-                "method": "lexical",
-                "model": null,
-                "similarity": 0.55625,
-                "source": "ols:snomed",
-                "target": "http://snomed.info/id/12214691000119109"
-              }
-            ]
-          ],
-          "termId": "SNOMED_12214691000119109",
-          "uri": "http://snomed.info/id/12214691000119109"
+          "ontology": "uberon",
+          "termId": "UBERON_0013280",
+          "uri": "http://purl.obolibrary.org/obo/UBERON_0013280"
         },
         {
-          "confidence": 0.8019405269622804,
-          "datasource": "snomed",
-          "label": "Left tibia vara",
+          "confidence": 0.81767237,
+          "datasource": "hao",
+          "label": "fore tibia",
           "mappingProvenance": [
             {
               "confidence": null,
               "input": "left tibia",
               "matchType": "OLS_EMBEDDING",
-              "matchedText": "Left tibia vara",
+              "matchedText": "fore tibia",
               "method": "semantic",
-              "model": "llama-embed-nemotron-8b_pca512",
-              "similarity": 0.8785848617553711,
-              "source": "ols:snomed",
-              "target": "http://snomed.info/id/15875351000119108"
+              "model": "harrier-oss-v1-27b_pca512",
+              "similarity": 0.918733,
+              "source": "ols:hao",
+              "target": "http://purl.obolibrary.org/obo/HAO_0000350"
             }
           ],
-          "ontology": "snomed",
-          "supportingProvenance": [
-            [
-              {
-                "confidence": 0.7416666666666666,
-                "input": "left tibia",
-                "matchType": "OLS_LEXICAL_CONTAINED",
-                "matchedText": "Left tibia vara",
-                "method": "lexical",
-                "model": null,
-                "similarity": 0.7416666666666666,
-                "source": "ols:snomed",
-                "target": "http://snomed.info/id/15875351000119108"
-              }
-            ]
-          ],
-          "termId": "SNOMED_15875351000119108",
-          "uri": "http://snomed.info/id/15875351000119108"
+          "ontology": "hao",
+          "termId": "HAO_0000350",
+          "uri": "http://purl.obolibrary.org/obo/HAO_0000350"
         }
       ],
       "error": null,
@@ -1946,7 +1934,7 @@
     {
       "candidates": [
         {
-          "confidence": 0.7984541988372803,
+          "confidence": 0.8641917800000001,
           "datasource": "chebi",
           "label": "nifedipine",
           "mappingProvenance": [
@@ -1956,8 +1944,8 @@
               "matchType": "OLS_EMBEDDING",
               "matchedText": "nifedipine",
               "method": "semantic",
-              "model": "llama-embed-nemotron-8b_pca512",
-              "similarity": 0.8971395492553711,
+              "model": "harrier-oss-v1-27b_pca512",
+              "similarity": 0.971002,
               "source": "ols:chebi",
               "target": "http://purl.obolibrary.org/obo/CHEBI_7565"
             }

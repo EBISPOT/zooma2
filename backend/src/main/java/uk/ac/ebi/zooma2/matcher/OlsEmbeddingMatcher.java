@@ -10,6 +10,7 @@ import java.util.Map;
 
 import java.util.concurrent.Callable;
 
+import uk.ac.ebi.zooma2.ZoomaConfig;
 import uk.ac.ebi.zooma2.api.v3.dto.V3MappingProvenanceStepDto;
 import uk.ac.ebi.zooma2.model.Annotation;
 import uk.ac.ebi.zooma2.model.OlsTerm;
@@ -21,9 +22,10 @@ import uk.ac.ebi.zooma2.util.Diagnostics;
  * Finds embedding-based matches from OLS using embeddings.
  * Uses vector similarity search to find semantically related ontology terms.
  * 
- * Note: OLS only supports its own llama-based models for embedding search,
- * so this matcher always uses the OLS default model regardless of the
- * user-selected model (which may be an OpenAI model for local vector search).
+ * Note: OLS can only search with the models it can embed a query with, so
+ * this matcher always uses the configured one ({@link ZoomaConfig#olsEmbeddingModel()})
+ * regardless of the user-selected model (which may be an OpenAI model for local
+ * vector search).
  */
 public class OlsEmbeddingMatcher implements AnnotationMatcher {
 
@@ -33,7 +35,7 @@ public class OlsEmbeddingMatcher implements AnnotationMatcher {
     private final int shallowResults;
     private final int timeoutMs;
     private final int maxScopedOntologies;
-    private static final String OLS_MODEL = "llama-embed-nemotron-8b_pca512";
+    private static final String OLS_MODEL = ZoomaConfig.olsEmbeddingModel();
     /** Default for the most target ontologies queried one by one (llm_search takes a single ontologyId per call). */
     public static final int DEFAULT_MAX_SCOPED_ONTOLOGIES = 5;
 
