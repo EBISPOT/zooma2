@@ -36,6 +36,26 @@ jobs:
         working-directory: backend
         run: mvn --batch-mode --no-transfer-progress -DskipTests package
 
+      - name: Set up Node.js with npm cache
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+
+      - name: Install frontend dependencies
+        working-directory: frontend
+        run: npm ci --prefer-offline --no-audit --no-fund
+
+      - name: Build frontend assets
+        working-directory: frontend
+        env:
+          PUBLIC_URL: /spot/zooma/
+          # Keep API requests relative so the same image serves dev and prod.
+          REACT_APP_APIURL: /spot/zooma/
+          ZOOMA_MINIFY: 'true'
+        run: node build.mjs
+
       - name: Log in to the Container registry
         uses: docker/login-action@f054a8b539a109f9f41c372932f1ae047eff08c9
         with:

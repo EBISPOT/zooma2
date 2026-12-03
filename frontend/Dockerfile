@@ -1,26 +1,4 @@
-FROM node:20-bookworm-slim AS build
-
-WORKDIR /workspace
-
-COPY package.json package-lock.json ./
-RUN npm ci
-
-COPY . .
-
-ARG PUBLIC_URL=/spot/zooma/
-# The API is served under the same path prefix on every host (www, wwwdev),
-# so a relative URL lets one image serve both; the old absolute default made
-# a prod deployment of this image call the dev API. Only the fetch prefix
-# uses it. Override at build time for a non-standard layout.
-ARG REACT_APP_APIURL=/spot/zooma/
-ARG ZOOMA_MINIFY=true
-
-ENV PUBLIC_URL=${PUBLIC_URL}
-ENV REACT_APP_APIURL=${REACT_APP_APIURL}
-ENV ZOOMA_MINIFY=${ZOOMA_MINIFY}
-
-RUN node build.mjs
-
+# Build frontend/dist with Node.js before packaging this runtime image; see README.md.
 FROM caddy:2-alpine
 
 ARG PUBLIC_URL=/spot/zooma/
@@ -40,7 +18,7 @@ RUN addgroup -S -g 1279 zooma \
     && chown -R 5534:1279 /data /config
 
 COPY --chown=5534:1279 Caddyfile /etc/caddy/Caddyfile
-COPY --chown=5534:1279 --from=build /workspace/dist /srv
+COPY --chown=5534:1279 dist /srv
 
 USER 5534:1279
 
