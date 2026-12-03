@@ -3,8 +3,6 @@ imageTag: dev
 ingress:
   host: ""
   tlsSecretName: ""
-nfsServer: hh-isi-srv-vlan1496.ebi.ac.uk
-nfsDir: /ifs/public/rw/ontotools/zooma2/dev
 dbPath: /data/zooma.db
 # Ceiling on the SQLite cache (gzipped OLS responses); the oldest are dropped
 # to stay under it. 10 GiB fits in the pod's page cache next to the JVM, so

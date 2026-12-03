@@ -472,13 +472,21 @@ public class OlsClientRepo {
         }
     }
 
-    private OlsTerm olsTermFromEntity(JsonObject obj) {
+    /**
+     * A term from one element of an OLS search response (lexical search,
+     * llm_search, llm_similar). Each field is read under its V2 name first, then
+     * its V1 name. Synonyms are {@code synonym} in V2, a list whose items are
+     * plain strings or, for a synonym that carries axioms, objects holding the
+     * text in {@code value}.
+     */
+    OlsTerm olsTermFromEntity(JsonObject obj) {
         OlsTerm term = new OlsTerm();
         term.iri = firstStringMember(obj, "iri");
         term.label = firstStringMember(obj, "label");
         term.short_form = firstStringMember(obj, "shortForm", "short_form");
         term.ontology_name = firstStringMember(obj, "ontologyId", "ontology_name");
-        term.synonyms = stringListMember(obj, "synonyms");
+        List<String> synonyms = stringListMember(obj, "synonym");
+        term.synonyms = synonyms != null ? synonyms : stringListMember(obj, "synonyms");
         term.is_obsolete = firstBooleanMember(obj, "isObsolete", "is_obsolete");
         term.score = firstDoubleMember(obj, "score");
         return term;

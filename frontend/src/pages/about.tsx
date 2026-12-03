@@ -79,6 +79,20 @@ export default function About() {
 
           <Divider sx={{ my: 5 }} />
 
+          <Section title="Ask DocBot">
+            <Typography paragraph>
+              Ask questions about ZOOMA and other ontology tools using the DocBot chat widget.
+              You can also{' '}
+              <MUILink
+                href="https://www.ebi.ac.uk/docbot/?selected=ontology_tools"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                open Ontology Tools DocBot in a new tab
+              </MUILink>.
+            </Typography>
+          </Section>
+
           <Section title="How It Works">
             <Typography paragraph>
               ZOOMA combines dictionary based lookup in ontologies, curated mappings, and LLM embeddings to produce ranked candidate terms. The API returns a structured mapping response with

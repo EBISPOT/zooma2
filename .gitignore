@@ -6,5 +6,7 @@ bundle.js.map
 *.db-shm
 # Allow compressed test databases to be committed (tracked by LFS)
 !tests/**/*.db.gz
+/.idea
+/.vscode
 
 
