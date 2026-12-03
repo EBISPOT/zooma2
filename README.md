@@ -83,6 +83,25 @@ docker run -p 8090:8090 -v /path/to/data:/data zooma2-backend
 The image workflow builds the JAR on the GitHub runner using the same Maven
 dependency cache as the integration tests, then copies it into the image.
 
+Build the frontend assets with Node.js 20 before packaging the Caddy image:
+
+```bash
+(
+  cd frontend
+  npm ci --prefer-offline --no-audit --no-fund
+  PUBLIC_URL=/spot/zooma/ REACT_APP_APIURL=/spot/zooma/ ZOOMA_MINIFY=true node build.mjs
+)
+docker build -t zooma2-frontend frontend/
+docker run -p 8080:8080 zooma2-frontend
+```
+
+The image workflow caches npm downloads using `frontend/package-lock.json`, builds
+`frontend/dist` on the GitHub runner, then copies it into the Caddy image.
+The relative API URL lets the same image serve dev and prod. Custom deployment
+paths must match the asset build's `PUBLIC_URL` and the image's `PUBLIC_URL` and
+`PUBLIC_PATH` build arguments. The local Caddy container serves only the frontend;
+API requests need the backend routing provided by the deployment.
+
 ## DocBot
 
 The frontend embeds the [DocBot widget](https://ebi-wp.gitdocs.ebi.ac.uk/docbot_docs/adding-docbot-modal-to-project.html)
