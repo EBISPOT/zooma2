@@ -72,7 +72,13 @@ UPDATE_EXPECTED=1 ./tests/run_tests.sh
 
 ## Docker
 
+Build the backend JAR with JDK 21 and Maven before packaging the runtime image:
+
 ```bash
+mvn -f backend/pom.xml --batch-mode --no-transfer-progress -DskipTests package
 docker build -t zooma2-backend backend/
 docker run -p 8090:8090 -v /path/to/data:/data zooma2-backend
 ```
+
+The image workflow builds the JAR on the GitHub runner using the same Maven
+dependency cache as the integration tests, then copies it into the image.
