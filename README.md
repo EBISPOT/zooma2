@@ -82,3 +82,15 @@ docker run -p 8090:8090 -v /path/to/data:/data zooma2-backend
 
 The image workflow builds the JAR on the GitHub runner using the same Maven
 dependency cache as the integration tests, then copies it into the image.
+
+## DocBot
+
+The frontend embeds the [DocBot widget](https://ebi-wp.gitdocs.ebi.ac.uk/docbot_docs/adding-docbot-modal-to-project.html)
+with the `ontology_tools` context. Both dev and prod use the production DocBot API.
+The widget lives outside the React root in `frontend/index.html.in` so navigation
+preserves the conversation. Its SDK, stylesheet and font sources are allowed by
+the content-security policy in `frontend/Caddyfile`. The About page also links to
+the standalone chat if the widget is unavailable.
+
+DocBot requires non-EBI origins, including localhost, to be allowlisted by its team
+for API access.
