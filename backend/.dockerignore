@@ -1,8 +1,6 @@
-target
-*.db
-*.db-*
-*.log
-.DS_Store
-.git
-.gitignore
-dependency-reduced-pom.xml
+# The runtime image only needs the packaged JAR and application config.
+**
+!Dockerfile
+!config.json
+!target/
+!target/zooma2-1.0-SNAPSHOT.jar
