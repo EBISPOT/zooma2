@@ -4,6 +4,8 @@
     <meta charset="utf-8" />
     <link rel="icon" href="%PUBLIC_URL%/images/favicon.ico" />
     <link rel="stylesheet" href="%PUBLIC_URL%/styles.css" />
+    <link rel="stylesheet" href="https://docbot-64c680.gitdocs.ebi.ac.uk/dist/Chatbot-Modal.css" />
+    <script type="module" src="https://docbot-64c680.gitdocs.ebi.ac.uk/Chatbot-Modal.web.js"></script>
     <style>
       @import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&display=swap");
     </style>
@@ -39,6 +41,12 @@
   <body>
     <noscript>You need to enable JavaScript to run this app.</noscript>
     <div id="root"></div>
+    <!-- Keep one widget outside React so navigation preserves the conversation. -->
+    <docbot-modal
+      selectedteam="ontology_tools"
+      backendurl="https://www.ebi.ac.uk/docbot/api"
+      enableselector="false"
+    ></docbot-modal>
   </body>
 
 	<script src="%PUBLIC_URL%/bundle.js" type="text/javascript"></script>
